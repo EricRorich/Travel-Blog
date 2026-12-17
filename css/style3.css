@@ -1,0 +1,8 @@
+#hero {
+  position: relative;
+  height: clamp(360px, 35.8dvw, 515px);
+  background-image: url("../assets/img/home/cappadocia-balloons.webp");
+  background-size: 80% auto;
+  background-position: right 55%;
+  background-repeat: no-repeat;
+}
