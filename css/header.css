@@ -1,0 +1,114 @@
+/* HEADER */
+header {
+  background-color: #4ea487;
+}
+
+header .content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  min-height: 128px;
+  padding-left: 24px;
+}
+
+.logo {
+  width: 72px;
+}
+
+#menu, .menu-button, .mobile-nav {
+  display: none;
+}
+
+.nav-bar {
+  display: flex;
+  gap: 72px;
+}
+
+.nav-bar a {
+  font-family: "Arima", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #f8f5eb;
+  padding: 12px 0;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: 100% auto;
+}
+
+.nav-highlights:hover {
+  background-image: url("../assets/icons/underline-highlights.svg");
+}
+
+.nav-faq:hover {
+  background-image: url("../assets/icons/underline-faq.svg");
+}
+
+.nav-contact:hover {
+  background-image: url("../assets/icons/underline-contact.svg");
+}
+
+/* BURGER-MENÜ UND MOBILE NAVIGATION */
+@media screen and (max-width: 768px) {
+  header .content {
+    flex-direction: column;
+    min-height: 70px;
+    padding: 7px 0;
+    gap: 0;
+  }
+
+  .logo {
+    width: 56px;
+  }
+
+  #menu, .menu-button {
+    display: block;
+    position: absolute;
+    top: 12px;
+    right: 0;
+  }
+
+  .menu-button {
+    width: 44px;
+    text-align: center;
+    font-size: 32px;
+    color: white;
+    cursor: pointer;
+  }
+
+  .nav-bar {
+    gap: 24px;
+    height: 52px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s;
+  }
+
+  .nav-bar a {
+    display: none;
+    font-size: 19px;
+  }
+
+  #menu:checked ~ .menu-button {
+    color: #f1c953;
+  }
+
+  #menu:checked ~ .nav-bar {
+    max-height: 64px;
+  }
+
+  #menu:checked ~ .nav-bar a {
+    display: block;
+  }
+
+  .mobile-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 72px;
+    background-color: #f1c953;
+  }
+}

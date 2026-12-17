@@ -1,0 +1,97 @@
+/* GLOBALE EINSTELLUNGEN */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Palanquin", sans-serif;
+  color: #54370d;
+  line-height: 1.3;
+}
+
+main {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.content {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  display: block;
+}
+
+h1, h2 {
+  font-family: "Arima", sans-serif;
+  line-height: 1.1;
+}
+
+h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  font-size: clamp(36px, 5dvw, 52px);
+  color: #4ea487;
+}
+
+h2 img {
+  width: clamp(36px, 5dvw, 48px);
+}
+
+/* SCHRIFTARTEN */
+@font-face {
+  font-family: "Arima";
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/arima-700.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Palanquin";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/palanquin-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Palanquin";
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/palanquin-500.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Palanquin";
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/palanquin-700.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Palanquin Dark";
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/fonts/palanquin-dark-600.woff2") format("woff2");
+}
+
+/* Die Schalter bleiben mit der Tastatur erreichbar. Angezeigt werden die Labels. */
+.switch {
+  position: absolute;
+  opacity: 0;
+}
+
+.switch:focus-visible ~ label,
+.slider .switch:focus-visible ~ .slider-points {
+  box-shadow: 0 0 0 3px #54370d;
+}
