@@ -1,5 +1,5 @@
 /* HERO */
-#hero {
+.hero {
   position: relative;
   height: clamp(360px, 35.8dvw, 515px);
   background-image: url("../assets/img/home/cappadocia-balloons.webp");
