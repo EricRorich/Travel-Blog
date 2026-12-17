@@ -274,9 +274,10 @@ main .content {
   cursor: pointer;
 }
 
-.question input:checked ~ label {
+.question input:checked + label {
   background-image: url("../assets/icons/faq-collapse.svg");
 }
+
 
 .answer {
   overflow: hidden;

@@ -16,10 +16,19 @@
     <header id="home">
       <div class="content">
         <a href="index.html">
-          <img class="logo" src="assets/icons/travel-blog-logo.webp" alt="Travel Blog – Home" />
+          <img
+            class="logo"
+            src="assets/icons/travel-blog-logo.webp"
+            alt="Travel Blog – Home"
+          />
         </a>
 
-        <input class="switch" type="checkbox" id="menu" aria-label="Toggle menu" />
+        <input
+          class="switch"
+          type="checkbox"
+          id="menu"
+          aria-label="Toggle menu"
+        />
         <label class="menu-button" for="menu">☰</label>
 
         <nav class="nav-bar" aria-label="Main navigation">
@@ -33,30 +42,63 @@
     <!-- Header und Footer stehen außerhalb von main, damit das Grün bis zum Rand reicht. -->
     <main>
       <!-- HERO -->
-      <section id="hero">
+      <section class="hero">
         <div class="hero-text">
           <h1>Cappadocia</h1>
-          <p>From sunrise balloons to hidden cave dwellings, every moment feels unreal in the best way.</p>
+          <p>
+            From sunrise balloons to hidden cave dwellings, every moment feels
+            unreal in the best way.
+          </p>
         </div>
-        <img class="stamp" src="assets/icons/cappadocia-badge.svg" alt="Cappadocia, Turkey" />
+        <img
+          class="stamp"
+          src="assets/icons/cappadocia-badge.svg"
+          alt="Cappadocia, Turkey"
+        />
       </section>
 
       <!-- HIGHLIGHTS -->
       <section id="highlights" class="content">
-        <h2><img src="assets/icons/highlights-rocket.svg" alt="" />Highlights</h2>
+        <h2>
+          <img src="assets/icons/highlights-rocket.svg" alt="" />Highlights
+        </h2>
         <p class="intro">
-          From the vibrant cultures of Asia to the sun-drenched islands of the Caribbean
-          and the serene landscapes of Scandinavia, each destination offers a distinct way to explore the world.
+          From the vibrant cultures of Asia to the sun-drenched islands of the
+          Caribbean and the serene landscapes of Scandinavia, each destination
+          offers a distinct way to explore the world.
         </p>
 
         <!-- Die drei Radiobuttons gehören durch den gleichen Namen zusammen. -->
         <div class="slider">
-          <input class="switch" type="radio" name="travel" id="beaches" aria-label="Beaches" checked />
-          <input class="switch" type="radio" name="travel" id="copenhagen" aria-label="Copenhagen" />
-          <input class="switch" type="radio" name="travel" id="pattaya" aria-label="Pattaya" />
+          <input
+            class="switch"
+            type="radio"
+            name="travel"
+            id="beaches"
+            aria-label="Beaches"
+            checked
+          />
+          <input
+            class="switch"
+            type="radio"
+            name="travel"
+            id="copenhagen"
+            aria-label="Copenhagen"
+          />
+          <input
+            class="switch"
+            type="radio"
+            name="travel"
+            id="pattaya"
+            aria-label="Pattaya"
+          />
 
           <div class="slider-images">
-            <img class="beach-photo" src="assets/img/article1/beach-yellow-dress.webp" alt="" />
+            <img
+              class="beach-photo"
+              src="assets/img/article1/beach-yellow-dress.webp"
+              alt=""
+            />
             <img src="assets/img/article2/copenhagen-nyhavn.webp" alt="" />
             <img src="assets/img/article3/pattaya-coast.webp" alt="" />
           </div>
@@ -65,24 +107,44 @@
           <a class="slide beach-link" href="article1.html">
             <div class="slide-text">
               <h3>The World’s Most Breathtaking Beaches</h3>
-              <p class="desktop-description">From powder-soft white sands to dramatic coastlines kissed by turquoise waves, these beaches are more than destinations — they’re feelings.</p>
-              <p class="mobile-description">From powder-soft white sands to dramatic coastlines kissed by turquoise waves, these ...</p>
+              <p class="desktop-description">
+                From powder-soft white sands to dramatic coastlines kissed by
+                turquoise waves, these beaches are more than destinations —
+                they’re feelings.
+              </p>
+              <p class="mobile-description">
+                From powder-soft white sands to dramatic coastlines kissed by
+                turquoise waves, these ...
+              </p>
             </div>
           </a>
 
           <a class="slide copenhagen-link" href="article2.html">
             <div class="slide-text">
               <h3>Copenhagen in 3 Days: Big Experiences, Smart Spending</h3>
-              <p class="desktop-description">Discover Copenhagen, where historic charm meets modern design, vibrant cycling culture and waterfront living.</p>
-              <p class="mobile-description">Discover Copenhagen, where historic charm meets modern design, vibrant cycling ...</p>
+              <p class="desktop-description">
+                Discover Copenhagen, where historic charm meets modern design,
+                vibrant cycling culture and waterfront living.
+              </p>
+              <p class="mobile-description">
+                Discover Copenhagen, where historic charm meets modern design,
+                vibrant cycling ...
+              </p>
             </div>
           </a>
 
           <a class="slide pattaya-link" href="article3.html">
             <div class="slide-text">
               <h3>Pattaya Pulse:<br />Food, Sun and Neon Nights</h3>
-              <p class="desktop-description">From bustling promenades to nearby islands, the city offers an energetic and diverse escape. Discover Pattaya City,  with vibrant nightlife and rich cultural landmarks.</p>
-              <p class="mobile-description">From bustling promenades to nearby islands, the city offers an energetic and diverse escape...</p>
+              <p class="desktop-description">
+                From bustling promenades to nearby islands, the city offers an
+                energetic and diverse escape. Discover Pattaya City, with
+                vibrant nightlife and rich cultural landmarks.
+              </p>
+              <p class="mobile-description">
+                From bustling promenades to nearby islands, the city offers an
+                energetic and diverse escape...
+              </p>
             </div>
           </a>
 
@@ -102,31 +164,50 @@
           <input class="switch" type="checkbox" id="team" />
           <label for="team">What’s the story behind my travel blog?</label>
           <div class="answer">
-            <p>This blog started as a class project. The three of us — Eric, Mohamad and Martin — each picked a place to write about.</p>
+            <p>
+              This blog started as a class project. The three of us — Eric,
+              Mohamad and Martin — each picked a place to write about.
+            </p>
           </div>
         </div>
 
         <div class="question">
           <input class="switch" type="checkbox" id="planning" />
-          <label for="planning">How do I plan, document, and share my travels?</label>
+          <label for="planning"
+            >How do I plan, document, and share my travels?</label
+          >
           <div class="answer">
-            <p>I pin places on a map and group nearby stops into a day’s route. On the trip, I take notes and photos to share in each guide.</p>
+            <p>
+              I pin places on a map and group nearby stops into a day’s route.
+              On the trip, I take notes and photos to share in each guide.
+            </p>
           </div>
         </div>
 
         <div class="question">
           <input class="switch" type="checkbox" id="budget" />
-          <label for="budget">How can brands, companies, or fellow creators collaborate with me or get in touch?</label>
+          <label for="budget"
+            >How can brands, companies, or fellow creators collaborate with me
+            or get in touch?</label
+          >
           <div class="answer">
-            <p>Tell me what you have in mind, when you’d like to work together and how to reach you. This demo form doesn’t send messages.</p>
+            <p>
+              Tell me what you have in mind, when you’d like to work together
+              and how to reach you. This demo form doesn’t send messages.
+            </p>
           </div>
         </div>
 
         <div class="question">
           <input class="switch" type="checkbox" id="photos" />
-          <label for="photos">How can readers support this blog and the work behind it?</label>
+          <label for="photos"
+            >How can readers support this blog and the work behind it?</label
+          >
           <div class="answer">
-            <p>Follow me for more content like this, and share the article with your friends!</p>
+            <p>
+              Follow me for more content like this, and share the article with
+              your friends!
+            </p>
           </div>
         </div>
       </section>
@@ -136,7 +217,8 @@
         <h2><img src="assets/icons/contact.svg" alt="" />Contact form</h2>
         <p class="intro">
           Have a question or an idea to collaborate?<br />
-          Get in touch—I’d love to hear from you and explore how we can work together.
+          Get in touch—I’d love to hear from you and explore how we can work
+          together.
         </p>
 
         <form>
@@ -155,7 +237,10 @@
           <textarea id="message" rows="2"></textarea>
 
           <input class="switch" type="checkbox" id="privacy" />
-          <label class="privacy-text" for="privacy">I've read the privacy policy and agree to the processing of my data as outlined.</label>
+          <label class="privacy-text" for="privacy"
+            >I've read the privacy policy and agree to the processing of my data
+            as outlined.</label
+          >
 
           <!-- Laut Kurscheckliste ist kein Versand vorgesehen. -->
           <button type="button">Send</button>
@@ -167,7 +252,9 @@
     <footer>
       <div class="content">
         <div class="footer-info">
-          <p><img src="assets/icons/copyright.svg" alt="©" />Travel Blog 2026</p>
+          <p>
+            <img src="assets/icons/copyright.svg" alt="©" />Travel Blog 2026
+          </p>
           <a href="impressum.html">Imprint</a>
           <p>Cookie Preferences</p>
         </div>
@@ -184,10 +271,18 @@
 
     <!-- MOBILE NAVIGATION -->
     <nav class="mobile-nav" aria-label="Quick navigation">
-      <a href="index.html#home"><img src="assets/icons/nav-home.svg" alt="Home" /></a>
-      <a href="index.html#highlights"><img src="assets/icons/nav-highlights.svg" alt="Highlights" /></a>
-      <a href="index.html#faq"><img src="assets/icons/nav-faq.svg" alt="FAQ" /></a>
-      <a href="index.html#contact"><img src="assets/icons/nav-contact.svg" alt="Contact" /></a>
+      <a href="index.html#home"
+        ><img src="assets/icons/nav-home.svg" alt="Home"
+      /></a>
+      <a href="index.html#highlights"
+        ><img src="assets/icons/nav-highlights.svg" alt="Highlights"
+      /></a>
+      <a href="index.html#faq"
+        ><img src="assets/icons/nav-faq.svg" alt="FAQ"
+      /></a>
+      <a href="index.html#contact"
+        ><img src="assets/icons/nav-contact.svg" alt="Contact"
+      /></a>
     </nav>
   </body>
 </html>

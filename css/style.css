@@ -1,9 +1,22 @@
+/* GLOBALE FARBEN */
+:root {
+  --color-green: #4ea487;
+  --color-yellow: #f1c953;
+  --color-brown: #54370d;
+  --color-gray: #737373;
+  --color-cream: #f8f5eb;
+}
+
 /* GLOBALE EINSTELLUNGEN */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   scroll-behavior: smooth;
+}
+
+.hero {
+  position: relative;
 }
 
 body {
