@@ -141,7 +141,8 @@ main .content {
 .slide-text {
   max-width: 780px;
   padding: 20px 24px;
-  background-color: rgba(15, 47, 43, 0.65);
+  background-color: rgba(135, 174, 208, 0.5);
+  border-radius: 30px;
 }
 
 .slide-text h3 {
@@ -210,13 +211,16 @@ main .content {
   .slider-images img, .slide {
     height: 477px;
   }
+  .beach-photo {
+  object-position: 50% 80%;
+}
 
   .slide {
-    padding: 40px 14px 0;
+    padding: 80px 14px 0;
   }
 
   .slide-text {
-    padding: 16px;
+    padding: 12px;
   }
 
   .slide-text h3 {
@@ -236,8 +240,7 @@ main .content {
   }
 
   .slider-points {
-    bottom: 4px;
-    background-color: white;
+    bottom: 80px;
   }
 
   .slider-points label {

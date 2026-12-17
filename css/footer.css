@@ -57,8 +57,10 @@ footer .content {
   }
 
   .social-media {
-    gap: 12px;
-  }
+  gap: 12px;
+  margin-top: auto;
+  margin-bottom: 18px;
+}
 
   .social-media img {
     height: 24px;
@@ -69,7 +71,7 @@ footer .content {
   footer .content {
     flex-direction: column;
     justify-content: center;
-    padding: 24px 0;
+    padding: 24px 0 0;
   }
 
   .footer-info {
