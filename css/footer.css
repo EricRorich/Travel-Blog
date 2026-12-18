@@ -35,6 +35,15 @@ footer .content {
   gap: 16px;
 }
 
+.social-media img {
+  transition: transform 0.25s ease-in-out;
+}
+
+.social-media a:hover img,
+.social-media a:focus-visible img {
+  transform: translateY(-4px) scale(1.1);
+}
+
 @media screen and (max-width: 768px) {
   /* Platz für die feste Symbolleiste lassen. */
   footer {
