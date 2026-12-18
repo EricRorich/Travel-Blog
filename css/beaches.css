@@ -1,0 +1,86 @@
+/* 14.2857px ist der fest pixwelwert */
+
+main {
+    /* Damit beide parallel zu eineander stehen */
+    section{
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+        margin-top: 50px;
+    }
+  .switch-text {
+    
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    text-align: left;
+    width: clamp(350px, 192.8571px + 49.1071dvw, 900px);
+    gap: 40px;
+    h2 {
+      font-family: Arima;
+      font-size: clamp(40px, 33.1429px + 2.1429dvw, 64px);
+      font-weight: bold;
+      color: rgba(241, 201, 83, 1);
+      padding-bottom: 10px;
+    }
+    h3 {
+      font-size: clamp(20px, 14.2857px + 1.7857dvw, 40px);
+      font-family: Palanquin;
+      font-weight: SemiBold;
+      color: rgba(78, 164, 135, 1);
+    }
+  }
+
+  #text_format {
+
+      font-family: Palanquin;
+      font-size: clamp(18px, 15.1429px + 0.8929dvw, 28px);
+      color: rgba(84, 55, 13, 1);
+    
+  }
+
+  #clean_undertext {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    img {
+      padding-right: 5px;
+    }
+    p {
+      font-size: 16px;
+      padding-right: 30px;
+    }
+  }
+  #author {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 290px;
+    height: auto;
+    background: rgba(78, 164, 135, 0.2);
+    border-radius: 30px;
+    padding: 16px;
+    gap: 16px;
+    img {
+      width: 120px;
+      height: 120px;
+      border-radius: 60px;
+    }
+    h3 {
+      font-family: Arima;
+      font-weight: bold;
+      font-size: clamp(16px, 15.4286px + 0.1786dvw, 18px);
+      color: var(--brown);
+    }
+    p {
+        text-align: center;
+      font-family: Arima;
+      font-size: clamp(16px, 15.4286px + 0.1786dvw, 18px);
+    }
+  }
+  #a-text {
+      font-size: 16px;
+      font-weight: 400;
+  }
+}
