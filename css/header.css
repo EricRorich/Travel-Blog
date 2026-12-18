@@ -16,11 +16,14 @@ header .content {
   width: 72px;
 }
 
-#menu, .menu-button, .mobile-nav {
+#menu,
+.menu-button,
+.mobile-nav {
   display: none;
 }
 
-.nav-bar ul, .mobile-nav ul {
+.nav-bar ul,
+.mobile-nav ul {
   display: flex;
   list-style: none;
 }
@@ -39,6 +42,10 @@ header .content {
   background-repeat: no-repeat;
   background-position: center bottom;
   background-size: 100% auto;
+}
+a:hover {
+  transition-delay: 1s;
+  color: yellow;
 }
 
 .nav-highlights:hover {
@@ -66,7 +73,8 @@ header .content {
     width: 56px;
   }
 
-  #menu, .menu-button {
+  #menu,
+  .menu-button {
     display: block;
     position: absolute;
     top: 12px;
