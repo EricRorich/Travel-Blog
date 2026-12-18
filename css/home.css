@@ -9,8 +9,6 @@
 }
 
 .hero-text {
-  display: flex;
-  flex-direction: column;
   justify-content: center;
   gap: 24px;
   width: 45%;
@@ -93,7 +91,7 @@ main .content {
 .slider {
   position: relative;
   overflow: hidden;
-  margin-top: 80px;
+  margin-top: clamp(32px, 8dvw - 32px, 80px);
 }
 
 .slider-images {
@@ -165,7 +163,7 @@ main .content {
 }
 
 .slide:hover h3, .slide:focus-visible h3 {
-  color: #f1c953;
+  color: var(--color-yellow);
 }
 
 .slider-points {
@@ -200,11 +198,7 @@ main .content {
     display: none;
   }
 
-  .slider {
-    margin-top: 32px;
-  }
-
-  /* Auf dem Handy stehen die Punkte unter dem Foto. */
+  /* Die Punkte liegen 24 px über dem unteren Bildrand. */
   .slider-images {
     margin-bottom: 56px;
   }
@@ -212,9 +206,10 @@ main .content {
   .slider-images img, .slide {
     height: 477px;
   }
+
   .beach-photo {
-  object-position: 50% 80%;
-}
+    object-position: 50% 80%;
+  }
 
   .slide {
     padding: 80px 14px 0;
@@ -256,13 +251,18 @@ main .content {
 }
 
 /* FAQ – Jede Frage hat eine eigene Checkbox. */
+#faq {
+  gap: var(--gap-medium);
+}
+
+/* Die Überschrift hat zusätzlich zum flexiblen Abstand 16 px Platz. */
 #faq h2 {
-  margin-bottom: 48px;
+  margin-bottom: 16px;
 }
 
 .question {
   position: relative;
-  background-color: #f1c953;
+  background-color: var(--color-yellow);
   border-radius: 12px;
   padding: 0 16px;
 }
@@ -270,7 +270,7 @@ main .content {
 .question label {
   display: block;
   padding: 14px 36px 14px 0;
-  font-size: 24px;
+  font-size: var(--font-medium);
   font-weight: 700;
   background-image: url("../assets/icons/faq-expand.svg");
   background-repeat: no-repeat;
@@ -281,7 +281,6 @@ main .content {
 .question input:checked + label {
   background-image: url("../assets/icons/faq-collapse.svg");
 }
-
 
 .answer {
   overflow: hidden;
@@ -301,24 +300,6 @@ main .content {
   border-radius: 5px;
 }
 
-.question + .question {
-  margin-top: 32px;
-}
-
-@media screen and (max-width: 768px) {
-  #faq h2 {
-    margin-bottom: 32px;
-  }
-
-  .question label {
-    font-size: 20px;
-  }
-
-  .question + .question {
-    margin-top: 16px;
-  }
-}
-
 /* KONTAKT */
 #contact {
   max-width: 1100px;
@@ -326,8 +307,8 @@ main .content {
 }
 
 form {
-  margin-top: 64px;
-  font-size: 24px;
+  margin-top: var(--gap-large);
+  font-size: var(--font-medium);
   font-weight: 500;
 }
 
@@ -335,7 +316,7 @@ form {
   display: flex;
   align-items: flex-end;
   gap: 48px;
-  margin-bottom: 64px;
+  margin-bottom: var(--gap-large);
 }
 
 .contact-fields label {
@@ -349,9 +330,9 @@ form {
   padding: 8px 0;
   font-family: "Palanquin", sans-serif;
   font-size: 20px;
-  color: #54370d;
+  color: var(--color-brown);
   border: none;
-  border-bottom: 1px solid #54370d;
+  border-bottom: 1px solid var(--color-brown);
 }
 
 .privacy-text {
@@ -379,10 +360,10 @@ form button {
   width: 140px;
   height: 48px;
   margin: 0 auto;
-  border: 1px solid #737373;
+  border: 1px solid var(--color-gray);
   border-radius: 40px;
   background-color: white;
-  color: #737373;
+  color: var(--color-gray);
   font-family: "Arima", sans-serif;
   font-size: 24px;
   font-weight: 700;
@@ -390,8 +371,8 @@ form button {
 
 #privacy:checked ~ button {
   border: none;
-  background-color: #4ea487;
-  color: #f1c953;
+  background-color: var(--color-green);
+  color: var(--color-yellow);
 }
 
 @media screen and (max-width: 768px) {
@@ -403,14 +384,8 @@ form button {
     display: none;
   }
 
-  form {
-    font-size: 20px;
-    margin-top: 32px;
-  }
-
   .contact-fields {
     flex-direction: column;
     gap: 32px;
-    margin-bottom: 32px;
   }
 }

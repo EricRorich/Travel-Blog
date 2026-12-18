@@ -1,6 +1,6 @@
 /* HEADER */
 header {
-  background-color: #4ea487;
+  background-color: var(--color-green);
 }
 
 header .content {
@@ -20,16 +20,21 @@ header .content {
   display: none;
 }
 
-.nav-bar {
+.nav-bar ul, .mobile-nav ul {
   display: flex;
+  list-style: none;
+}
+
+.nav-bar ul {
   gap: 72px;
 }
 
 .nav-bar a {
+  display: block;
   font-family: "Arima", sans-serif;
   font-size: 24px;
   font-weight: 700;
-  color: #f8f5eb;
+  color: var(--color-cream);
   padding: 12px 0;
   background-repeat: no-repeat;
   background-position: center bottom;
@@ -76,8 +81,11 @@ header .content {
     cursor: pointer;
   }
 
-  .nav-bar {
+  .nav-bar ul {
     gap: 24px;
+  }
+
+  .nav-bar {
     height: 52px;
     max-height: 0;
     overflow: hidden;
@@ -90,7 +98,7 @@ header .content {
   }
 
   #menu:checked ~ .menu-button {
-    color: #f1c953;
+    color: var(--color-yellow);
   }
 
   #menu:checked ~ .nav-bar {
@@ -105,10 +113,13 @@ header .content {
     position: fixed;
     bottom: 0;
     width: 100%;
-    display: flex;
+    display: block;
+    background-color: var(--color-yellow);
+  }
+
+  .mobile-nav ul {
     align-items: center;
     justify-content: space-around;
     height: 72px;
-    background-color: #f1c953;
   }
 }

@@ -32,9 +32,11 @@
         <label class="menu-button" for="menu">☰</label>
 
         <nav class="nav-bar" aria-label="Main navigation">
-          <a class="nav-highlights" href="index.html#highlights">Highlights</a>
-          <a class="nav-faq" href="index.html#faq">FAQ</a>
-          <a class="nav-contact" href="index.html#contact">Contact</a>
+          <ul>
+            <li><a class="nav-highlights" href="index.html#highlights">Highlights</a></li>
+            <li><a class="nav-faq" href="index.html#faq">FAQ</a></li>
+            <li><a class="nav-contact" href="index.html#contact">Contact</a></li>
+          </ul>
         </nav>
       </div>
     </header>
@@ -43,7 +45,7 @@
     <main>
       <!-- HERO -->
       <section class="hero">
-        <div class="hero-text">
+        <div class="hero-text flex-column">
           <h1>Cappadocia</h1>
           <p>
             From sunrise balloons to hidden cave dwellings, every moment feels
@@ -157,7 +159,7 @@
       </section>
 
       <!-- FAQ: Die Vorlage enthält nur Platzhalter für die Antworten. Die Antworten sind Entwürfe. -->
-      <section id="faq" class="content">
+      <section id="faq" class="content flex-column">
         <h2><img src="assets/icons/faq.svg" alt="" />FAQ</h2>
 
         <div class="question">
@@ -270,18 +272,28 @@
 
     <!-- MOBILE NAVIGATION -->
     <nav class="mobile-nav" aria-label="Quick navigation">
-      <a href="index.html#home"
-        ><img src="assets/icons/nav-home.svg" alt="Home"
-      /></a>
-      <a href="index.html#highlights"
-        ><img src="assets/icons/nav-highlights.svg" alt="Highlights"
-      /></a>
-      <a href="index.html#faq"
-        ><img src="assets/icons/nav-faq.svg" alt="FAQ"
-      /></a>
-      <a href="index.html#contact"
-        ><img src="assets/icons/nav-contact.svg" alt="Contact"
-      /></a>
+      <ul>
+        <li>
+          <a href="index.html#home">
+            <img src="assets/icons/nav-home.svg" alt="Home" />
+          </a>
+        </li>
+        <li>
+          <a href="index.html#highlights">
+            <img src="assets/icons/nav-highlights.svg" alt="Highlights" />
+          </a>
+        </li>
+        <li>
+          <a href="index.html#faq">
+            <img src="assets/icons/nav-faq.svg" alt="FAQ" />
+          </a>
+        </li>
+        <li>
+          <a href="index.html#contact">
+            <img src="assets/icons/nav-contact.svg" alt="Contact" />
+          </a>
+        </li>
+      </ul>
     </nav>
   </body>
 </html>

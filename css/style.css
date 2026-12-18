@@ -1,10 +1,17 @@
-/* GLOBALE FARBEN */
+@import "fonts.css";
+
+/* GLOBALE VARIABLEN */
 :root {
   --color-green: #4ea487;
   --color-yellow: #f1c953;
   --color-brown: #54370d;
   --color-gray: #737373;
   --color-cream: #f8f5eb;
+
+  /* Gemeinsame Schriftgröße und Abstände */
+  --font-medium: clamp(20px, 2.5dvw, 24px);
+  --gap-medium: clamp(16px, 3dvw - 8px, 32px);
+  --gap-large: clamp(32px, 6dvw - 16px, 64px);
 }
 
 /* GLOBALE EINSTELLUNGEN */
@@ -15,10 +22,9 @@
   scroll-behavior: smooth;
 }
 
-
 body {
   font-family: "Palanquin", sans-serif;
-  color: #54370d;
+  color: var(--color-brown);
   line-height: 1.3;
 }
 
@@ -27,10 +33,16 @@ main {
   margin: 0 auto;
 }
 
+/* Begrenzt die Breite, ohne die Anordnung der Kinder vorzugeben. */
 .content {
   width: 90%;
   max-width: 1200px;
   margin: 0 auto;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
 }
 
 a {
@@ -52,47 +64,11 @@ h2 {
   align-items: center;
   gap: 8px;
   font-size: clamp(36px, 5dvw, 52px);
-  color: #4ea487;
+  color: var(--color-green);
 }
 
 h2 img {
   width: clamp(36px, 5dvw, 48px);
-}
-
-/* SCHRIFTARTEN */
-@font-face {
-  font-family: "Arima";
-  font-weight: 700;
-  font-display: swap;
-  src: url("../assets/fonts/arima-700.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "Palanquin";
-  font-weight: 400;
-  font-display: swap;
-  src: url("../assets/fonts/palanquin-400.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "Palanquin";
-  font-weight: 500;
-  font-display: swap;
-  src: url("../assets/fonts/palanquin-500.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "Palanquin";
-  font-weight: 700;
-  font-display: swap;
-  src: url("../assets/fonts/palanquin-700.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "Palanquin Dark";
-  font-weight: 600;
-  font-display: swap;
-  src: url("../assets/fonts/palanquin-dark-600.woff2") format("woff2");
 }
 
 /* Die Schalter bleiben mit der Tastatur erreichbar. Angezeigt werden die Labels. */
@@ -103,5 +79,5 @@ h2 img {
 
 .switch:focus-visible ~ label,
 .slider .switch:focus-visible ~ .slider-points {
-  box-shadow: 0 0 0 3px #54370d;
+  box-shadow: 0 0 0 3px var(--color-brown);
 }
