@@ -42,10 +42,11 @@ header .content {
   background-repeat: no-repeat;
   background-position: center bottom;
   background-size: 100% auto;
+  transition: color 0.3s ease-in-out;
 }
-a:hover {
-  transition-delay: 1s;
-  color: yellow;
+
+.nav-bar a:hover {
+  color: var(--color-yellow);
 }
 
 .nav-highlights:hover {
