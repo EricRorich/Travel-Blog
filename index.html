@@ -33,9 +33,15 @@
 
         <nav class="nav-bar" aria-label="Main navigation">
           <ul>
-            <li><a class="nav-highlights" href="index.html#highlights">Highlights</a></li>
+            <li>
+              <a class="nav-highlights" href="index.html#highlights"
+                >Highlights</a
+              >
+            </li>
             <li><a class="nav-faq" href="index.html#faq">FAQ</a></li>
-            <li><a class="nav-contact" href="index.html#contact">Contact</a></li>
+            <li>
+              <a class="nav-contact" href="index.html#contact">Contact</a>
+            </li>
           </ul>
         </nav>
       </div>
@@ -206,9 +212,7 @@
             >How can readers support this blog and the work behind it?</label
           >
           <div class="answer">
-            <p>
-              Give me your money!!!!!! now!!!!!
-            </p>
+            <p>Give me your money!!!!!! now!!!!!</p>
           </div>
         </div>
       </section>
@@ -223,28 +227,29 @@
         </p>
 
         <form>
-          <div class="contact-fields">
-            <label for="name">
-              What's your name?
-              <input type="text" id="name" />
-            </label>
-            <label for="email">
-              What's your email?
-              <input type="email" id="email" />
-            </label>
-          </div>
+         <div class="contact-fields">
+  <label for="name">
+    What's your name?
+    <input type="text" id="name" required />
+  </label>
 
-          <label for="message">How can I help?</label>
-          <textarea id="message" rows="2"></textarea>
+  <label for="email">
+    What's your email?
+    <input type="email" id="email" required />
+  </label>
+</div>
 
-          <input class="switch" type="checkbox" id="privacy" />
+<label for="message">How can I help?</label>
+<textarea id="message" rows="1" required></textarea>
+
+<input class="switch" type="checkbox" id="privacy" required />
           <label class="privacy-text" for="privacy"
             >I've read the privacy policy and agree to the processing of my data
             as outlined.</label
           >
 
           <!-- Laut Kurscheckliste ist kein Versand vorgesehen. -->
-          <button type="button">Send</button>
+          <button type="submit">Send</button>
         </form>
       </section>
     </main>
@@ -261,16 +266,32 @@
         </div>
 
         <div class="social-media">
-          <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">
+          <a
+            href="https://www.tiktok.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <img src="assets/icons/tiktok.svg" alt="TikTok" />
           </a>
-          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+          <a
+            href="https://www.youtube.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <img src="assets/icons/youtube.svg" alt="YouTube" />
           </a>
-          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+          <a
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <img src="assets/icons/facebook.svg" alt="Facebook" />
           </a>
-          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <img src="assets/icons/instagram.svg" alt="Instagram" />
           </a>
         </div>
