@@ -70,6 +70,76 @@ h1 {
   }
 }
 
+/* HERO-ANIMATION – Components_web, Varianten 01 bis 04 */
+@media screen and (min-width: 769px) and (prefers-reduced-motion: no-preference) {
+  .hero {
+    overflow: hidden;
+  }
+
+  /* Die Welle bewegt sich unabhängig vom Text.
+     Das Gelb links vom SVG füllt die gesamte Fläche aus. */
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 0 -100%;
+    background:
+      url("../assets/icons/hero-shape.svg") right top / auto 106% no-repeat,
+      linear-gradient(var(--color-yellow), var(--color-yellow)) left / 85% 100%
+        no-repeat;
+    transform: translateX(-27.5%);
+    animation: hero-wave 1601ms ease-in-out 901ms backwards;
+  }
+
+  /* Die gelbe Form liegt jetzt auf .hero::before. */
+  .hero-text {
+    position: relative;
+    background-image: none;
+    animation:
+      hero-fade 300ms ease-in-out 600ms backwards,
+      hero-move 1601ms ease-in-out 901ms backwards;
+  }
+
+  .hero .stamp {
+    animation: hero-fade 800ms ease-in-out 1702ms backwards;
+  }
+
+  @keyframes hero-fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  /* Die gelbe Ebene ist doppelt so breit wie die Hero-Sektion.
+     So bleibt auch beim Verschieben der linke Rand gelb. */
+  @keyframes hero-wave {
+    0% {
+      transform: translateX(13.5%);
+    }
+    50% {
+      transform: translateX(-19%);
+    }
+    100% {
+      transform: translateX(-27.5%);
+    }
+  }
+
+  /* Die Textbox ist nur 45% so breit wie die Hero-Sektion. */
+  @keyframes hero-move {
+    0% {
+      transform: translateX(72%);
+    }
+    50% {
+      transform: translateX(5%);
+    }
+    100% {
+      transform: translateX(0);
+    }
+  }
+}
+
 /* HIGHLIGHTS */
 main .content {
   padding-top: clamp(80px, 8.33dvw, 120px);
@@ -162,7 +232,8 @@ main .content {
   display: none;
 }
 
-.slide:hover h3, .slide:focus-visible h3 {
+.slide:hover h3,
+.slide:focus-visible h3 {
   color: var(--color-yellow);
 }
 
@@ -203,7 +274,8 @@ main .content {
     margin-bottom: 56px;
   }
 
-  .slider-images img, .slide {
+  .slider-images img,
+  .slide {
     height: 477px;
   }
 
@@ -323,7 +395,11 @@ form {
   width: 100%;
 }
 
-.contact-fields input, textarea {
+.contact-fields input,
+textarea {
+  height: 51px;
+  line-height: 1.3;
+
   display: block;
   width: 100%;
   margin-top: 12px;
@@ -334,7 +410,13 @@ form {
   border: none;
   border-bottom: 1px solid var(--color-brown);
 }
+form label[for="message"] {
+  display: block;
+}
 
+#message {
+  resize: vertical;
+}
 .privacy-text {
   display: block;
   max-width: 448px;
@@ -356,6 +438,10 @@ form {
 }
 
 form button {
+  cursor: pointer;
+  transition:
+    box-shadow 300ms linear,
+    text-shadow 300ms linear;
   display: block;
   width: 140px;
   height: 48px;
@@ -373,6 +459,12 @@ form button {
   border: none;
   background-color: var(--color-green);
   color: var(--color-yellow);
+}
+
+#privacy:checked ~ button:hover,
+#privacy:checked ~ button:focus-visible {
+  box-shadow: 0 4px 4px rgba(78, 164, 135, 0.3);
+  text-shadow: -2px 2px 4px rgba(0, 0, 0, 0.25);
 }
 
 @media screen and (max-width: 768px) {
