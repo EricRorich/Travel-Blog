@@ -70,14 +70,12 @@ h1 {
   }
 }
 
-/* HERO-ANIMATION – Components_web, Varianten 01 bis 04 */
+/* HERO-ANIMATION  */
+
 @media screen and (min-width: 769px) and (prefers-reduced-motion: no-preference) {
   .hero {
     overflow: hidden;
   }
-
-  /* Die Welle bewegt sich unabhängig vom Text.
-     Das Gelb links vom SVG füllt die gesamte Fläche aus. */
   .hero::before {
     content: "";
     position: absolute;
@@ -87,7 +85,7 @@ h1 {
       linear-gradient(var(--color-yellow), var(--color-yellow)) left / 85% 100%
         no-repeat;
     transform: translateX(-27.5%);
-    animation: hero-wave 1601ms ease-in-out 901ms backwards;
+    animation: hero-wave 1600ms ease-in-out 1900ms backwards;
   }
 
   /* Die gelbe Form liegt jetzt auf .hero::before. */
@@ -96,11 +94,11 @@ h1 {
     background-image: none;
     animation:
       hero-fade 300ms ease-in-out 600ms backwards,
-      hero-move 1601ms ease-in-out 901ms backwards;
+      hero-move 1600ms ease-in-out 1900ms backwards;
   }
 
   .hero .stamp {
-    animation: hero-fade 800ms ease-in-out 1702ms backwards;
+    animation: hero-fade 800ms ease-in-out 2700ms backwards;
   }
 
   @keyframes hero-fade {
@@ -111,28 +109,18 @@ h1 {
       opacity: 1;
     }
   }
-
-  /* Die gelbe Ebene ist doppelt so breit wie die Hero-Sektion.
-     So bleibt auch beim Verschieben der linke Rand gelb. */
   @keyframes hero-wave {
     0% {
       transform: translateX(13.5%);
-    }
-    50% {
-      transform: translateX(-19%);
     }
     100% {
       transform: translateX(-27.5%);
     }
   }
 
-  /* Die Textbox ist nur 45% so breit wie die Hero-Sektion. */
   @keyframes hero-move {
     0% {
       transform: translateX(72%);
-    }
-    50% {
-      transform: translateX(5%);
     }
     100% {
       transform: translateX(0);
@@ -157,7 +145,7 @@ main .content {
   text-align: center;
 }
 
-/* SLIDER – Das Fenster zeigt immer nur ein Bild. */
+/* SLIDER */
 .slider {
   position: relative;
   overflow: hidden;
@@ -180,7 +168,6 @@ main .content {
   object-position: 35% 80%;
 }
 
-/* Das erste Bild steht schon richtig. Für die anderen verschieben wir die Reihe. */
 #copenhagen:checked ~ .slider-images {
   transform: translateX(-100%);
 }
@@ -227,7 +214,6 @@ main .content {
   line-height: 1.2;
 }
 
-/* Die mobile Figma-Vorlage hat kürzere Bildtexte. */
 .mobile-description {
   display: none;
 }
@@ -268,8 +254,6 @@ main .content {
   #highlights .intro {
     display: none;
   }
-
-  /* Die Punkte liegen 24 px über dem unteren Bildrand. */
   .slider-images {
     margin-bottom: 56px;
   }
@@ -322,7 +306,7 @@ main .content {
   }
 }
 
-/* FAQ – Jede Frage hat eine eigene Checkbox. */
+/* FAQ */
 #faq {
   gap: var(--gap-medium);
 }
