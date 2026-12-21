@@ -34,29 +34,52 @@ header .content {
 
 .nav-bar a {
   display: block;
+  position: relative;
   font-family: "Arima", sans-serif;
   font-size: 24px;
   font-weight: 700;
   color: var(--color-cream);
   padding: 12px 0;
+  transition: color 0.3s ease-in-out;
+}
+
+/* Unterstriche vorbereiten */
+.nav-bar a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 18px;
   background-repeat: no-repeat;
   background-position: center bottom;
   background-size: 100% auto;
-}
-a:hover {
-  transition-delay: 1s;
-  color: yellow;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
 }
 
-.nav-highlights:hover {
+/* Schriftfarbe ändern */
+.nav-bar a:hover,
+.nav-bar a:focus-visible {
+  color: var(--color-yellow);
+}
+
+/* Unterstriche einblenden */
+.nav-bar a:hover::after,
+.nav-bar a:focus-visible::after {
+  opacity: 1;
+}
+
+/* SVG-Grafiken zuordnen */
+.nav-highlights::after {
   background-image: url("../assets/icons/underline-highlights.svg");
 }
 
-.nav-faq:hover {
+.nav-faq::after {
   background-image: url("../assets/icons/underline-faq.svg");
 }
 
-.nav-contact:hover {
+.nav-contact::after {
   background-image: url("../assets/icons/underline-contact.svg");
 }
 
