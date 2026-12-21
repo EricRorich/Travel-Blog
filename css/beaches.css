@@ -1,15 +1,14 @@
 /* 14.2857px ist der fest pixwelwert */
 
 main {
-    /* Damit beide parallel zu eineander stehen */
-    section{
-        display: flex;
-        flex-direction: row;
-        align-items: flex-start;
-        margin-top: 50px;
-    }
+  /* Damit beide parallel zu eineander stehen */
+  section {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    margin-top: 50px;
+  }
   .switch-text {
-    
     display: flex;
     justify-content: space-between;
     flex-direction: column-reverse;
@@ -33,11 +32,9 @@ main {
   }
 
   #text_format {
-
-      font-family: Palanquin;
-      font-size: clamp(18px, 15.1429px + 0.8929dvw, 28px);
-      color: rgba(84, 55, 13, 1);
-    
+    font-family: Palanquin;
+    font-size: clamp(18px, 15.1429px + 0.8929dvw, 28px);
+    color: rgba(84, 55, 13, 1);
   }
 
   #clean_undertext {
@@ -74,46 +71,87 @@ main {
       color: var(--brown);
     }
     p {
-        text-align: center;
+      text-align: center;
       font-family: Arima;
       font-size: clamp(16px, 15.4286px + 0.1786dvw, 18px);
     }
   }
   #a-text {
-      font-size: 16px;
-      font-weight: 400;
+    font-size: 16px;
+    font-weight: 400;
   }
 }
 .content {
-    width: 100%;
-    max-width: 1440px;
-    padding: 0px 20px;
+  width: 100%;
+  max-width: 1440px;
+  padding: 0px 20px;
 }
 
-
 p {
-    color: var(--color-3dbrown);
+  color: var(--color-3dbrown);
 }
 
 .text-list {
-    margin-top: 48px;
-    padding: 0 60px;
-    color: var(--color-3dbrown);
+  margin-top: 48px;
+  padding: 0 60px;
+  color: var(--color-3dbrown);
 
-    p {
-        margin-bottom: 16px;
+  p {
+    margin-bottom: 16px;
+  }
+
+  ol {
+    padding-left: 20px;
+    margin: 0;
+
+    li {
+      margin-bottom: 0;
+
+      strong {
+        font-weight: 700;
+      }
+    }
+  }
+}
+
+#beach-slider {
+  display: flex;
+  justify-content: center;
+  margin: 80px 0;
+
+  .content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+    h3 {
+      width: 100%;
+      text-align: center;
+      font-family: Arima;
+      font-size: 32px;
+      color: var(--brown);
+      margin-bottom: 48px;
     }
 
-    ol {
-        padding-left: 20px;
-        margin: 0;
-
-        li {
-            margin-bottom: 0;
-
-            strong {
-                font-weight: 700;
-            }
-        }
+    img {
+      width: 20%;
+      max-width: 250px;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 16px;
+      margin-left: -25px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      transform: perspective(800px) rotateY(25deg);
+      transition: transform 0.3s;
     }
+
+    img:hover {
+      transform: scale(1.1);
+      z-index: 1;
+    }
+    img:hover ~ img {
+      transform: perspective(800px) rotateY(-25deg);
+    }
+  }
 }
