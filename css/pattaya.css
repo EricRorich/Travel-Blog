@@ -9,9 +9,11 @@
 main {
   max-width: 1440px;
   margin: 0 auto;
+  .section-wrapper {
+    display: flex;
+  }
   /* Damit beide parallel zu eineander stehen */
   section {
-    display: flex;
     flex-direction: row;
     align-items: flex-start;
     margin-top: 50px;
@@ -49,6 +51,10 @@ main {
     display: flex;
     align-items: center;
     margin-top: 20px;
+    p {
+      /* damit der umbruch sauber verläuft */
+      white-space: nowrap;
+    }
     img {
       padding-right: 5px;
     }
@@ -93,7 +99,7 @@ main {
   }
 
   #sec1_under-text {
-    padding-top: 220px;
+    padding-top: 40px;
     font-size: clamp(16px, 13.7143px + 0.7143dvw, 24px);
   }
   .sec1_wrap {
@@ -101,31 +107,37 @@ main {
   }
   #sec2-wrap {
     display: flex;
+    align-items: center;
     flex-direction: column;
-    section {
-      h3 {
-        font-family: Arima;
-        font-size: clamp(20px, 16.5714px + 1.0714dvw, 32px);
-        color: var(--color-brown);
+    h3 {
+      font-family: Arima;
+      font-weight: SemiBold;
+      font-size: clamp(20px, 16.5714px + 1.0714dvw, 32px);
+      color: var(--color-brown);
+    }
+    .diagramm {
+      margin: 20px 0px 70px 0px;
+      img {
+        width: clamp(320px, 228.5714px + 28.5714dvw, 640px);
+        height: auto;
+        border-radius: 53px;
+        box-shadow: 0px 6px 10px rgba(3, 7, 18, 0.5);
       }
-      .diagramm {
-        img {
-          width: clamp(320px, 228.5714px + 28.5714dvw, 640px);
-          height: auto;
-          flex: 1;
-        }
-      }
-      p {
-        font-size: clamp(16px, 13.7143px + 0.7143dvw, 24px);
-        color: var(--color-brown);
-      }
+    }
+    p {
+      font-size: clamp(16px, 13.7143px + 0.7143dvw, 24px);
+      color: var(--color-3dbrown);
     }
   }
 }
 
 @media screen and (max-width: 768px) {
-  main section {
+  main .section-wrapper {
     flex-direction: column;
+    order: 1;
+  }
+  .sec1_wrap {
+    width: 100%;
   }
   .switch-text {
     order: 1;
@@ -152,7 +164,7 @@ main {
     margin-bottom: 40px;
   }
   section article {
-    /* Author kontainer wird entfernt und in das ELternelement hinzugefügt. Damit kann ich Sie richtig einordnen*/
+    /* Author kontainer wird entfernt und in das Elternelement hinzugefügt. Damit kann ich Sie richtig einordnen*/
     display: contents;
   }
 }
