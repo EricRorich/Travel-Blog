@@ -247,7 +247,7 @@ main .content {
 #beaches:checked ~ .slider-points .beach-point,
 #copenhagen:checked ~ .slider-points .copenhagen-point,
 #pattaya:checked ~ .slider-points .pattaya-point {
-  background-image: url("../assets/icons/slider-active.svg");
+  background-image: url("../assets/icons/slider-active_yellow.svg");
 }
 
 @media screen and (max-width: 768px) {
@@ -420,7 +420,14 @@ form label[for="message"] {
 #privacy:checked ~ .privacy-text {
   background-image: url("../assets/icons/checkbox-checked.svg");
 }
+.privacy-policy {
+  color: var(--color-green);
+  font-weight: 400;
+}
 
+.privacy-policy:hover {
+  font-weight: 700;
+}
 form button {
   cursor: pointer;
   transition:

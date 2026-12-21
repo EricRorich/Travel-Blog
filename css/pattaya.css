@@ -1,8 +1,233 @@
-#hero {
+/* ARTIKEL 3 – PATTAYA */
+.pattaya {
+  --section-gap: clamp(32px, 8dvw - 27px, 88px);
+  padding: clamp(40px, 5.55dvw, 80px) 0;
+  color: var(--color-3dbrown);
+  font-size: clamp(16px, 1.67dvw, 24px);
+  line-height: 1.3;
+}
+
+.pattaya h2 {
+  color: var(--color-brown);
+  font-size: clamp(20px, 2.23dvw, 32px);
+  text-align: center;
+}
+
+/* ARTIKEL-EINSTIEG */
+.article-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(24px, 2dvw, 26px);
+  color: var(--color-brown);
+}
+
+.article-text {
+  flex: 1;
+}
+
+.article-subtitle {
+  color: var(--color-green);
+  font-size: clamp(20px, 2.78dvw, 40px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.article-text h1 {
+  margin: 8px 0;
+  color: var(--color-yellow);
+  font-size: clamp(36px, 4.45dvw, 64px);
+  line-height: 1.2;
+}
+
+.article-summary {
+  font-size: clamp(20px, 1.95dvw, 28px);
+  line-height: 1.15;
+}
+
+/* ARTIKELDATEN */
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px var(--gap-medium);
+  margin-top: clamp(24px, 2.78dvw, 40px);
+  font-size: 16px;
+}
+
+.article-meta p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* AUTORENPROFIL */
+.author-card {
+  width: 272px;
+  padding: 16px;
+  align-items: center;
+  border-radius: 30px;
+  background-color: rgba(78, 164, 135, 0.2);
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.author-card img {
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 16px;
+}
+
+.author-card h2,
+.author-role {
+  font-family: "Arima", sans-serif;
+  font-size: clamp(16px, 1.25dvw, 18px);
+  line-height: 1.1;
+}
+
+.author-bio {
+  margin-top: 12px;
+}
+
+.opening {
+  margin-top: clamp(40px, 3.34dvw, 48px);
+}
+
+/* Bild-Diagramme */
+.rainfall,
+.rainfall p,
+.chart-pair,
+.closing,
+.article-share {
+  margin-top: var(--section-gap);
+}
+
+/* Gemeinsame Eigenschaften aller Bild- Diagramme */
+.rainfall img,
+.chart img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: -8px 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.rainfall img {
+  max-width: 640px;
+  margin: 24px auto 0;
+}
+
+.chart-pair {
+  display: flex;
+  max-width: 1118px;
+  margin-inline: auto;
+  gap: clamp(32px, 5.55dvw, 80px);
+}
+
+.chart {
+  flex: 1;
+  min-width: 0;
+  gap: clamp(16px, 1.67dvw, 24px);
+}
+
+.chart img {
+  aspect-ratio: 11 / 10;
+  object-fit: contain;
+  margin-top: auto;
+}
+/* TEILEN */
+.article-share {
+  align-items: center;
+  gap: 48px;
+  font-family: "Arima", sans-serif;
+  color: var(--color-brown);
+  text-align: center;
+}
+
+.article-share p {
+  max-width: 463px;
+  line-height: 1.2;
+}
+
+.share-button {
   position: relative;
-  height: clamp(360px, 35.8dvw, 515px);
-  background-image: url("../assets/img/home/cappadocia-balloons.webp");
-  background-size: 80% auto;
-  background-position: right 55%;
-  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 158px;
+  height: 48px;
+  border-radius: 40px;
+  background-color: var(--color-green);
+  color: var(--color-yellow);
+  font-size: 24px;
+  transition:
+    box-shadow 300ms linear,
+    text-shadow 300ms linear;
+}
+
+.share-button::before {
+  content: "";
+  position: absolute;
+  right: 100%;
+  top: clamp(-30px, 17px - 3.3dvw, -8px);
+  width: clamp(54px, 6.12dvw, 88px);
+  aspect-ratio: 1;
+  background: url("../assets/icons/share-arrow.svg") center / contain no-repeat;
+  pointer-events: none;
+}
+
+.share-button:hover,
+.share-button:focus-visible {
+  box-shadow: 0 4px 4px rgba(78, 164, 135, 0.3);
+  text-shadow: -2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* MOBILE ANSICHT */
+@media screen and (max-width: 768px) {
+  .pattaya {
+    width: calc(100% - 32px);
+    padding: 24px 0 64px;
+    color: var(--color-brown);
+  }
+
+  .article-intro,
+  .chart-pair {
+    flex-direction: column;
+  }
+
+  .article-text h1 {
+    font-size: clamp(32px, 10.67dvw, 48px);
+    line-height: 1.05;
+  }
+
+  .article-summary,
+  .article-share {
+    font-size: 18px;
+  }
+
+  .article-meta {
+    gap: 8px 12px;
+  }
+
+  .article-meta p {
+    flex: 1 1 45%;
+  }
+
+  .author-card {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 374px) {
+  .article-subtitle {
+    font-size: 18px;
+  }
+
+  .article-meta {
+    font-size: 14px;
+    column-gap: 8px;
+  }
+
+  .article-meta p:nth-child(odd) {
+    flex: 0 0 126px;
+  }
 }
