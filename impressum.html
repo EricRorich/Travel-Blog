@@ -3,15 +3,152 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./css/style.css"/>
-    <link rel="stylesheet" href="./css/header.css"/>
-    <link rel="stylesheet" href="./css/footer.css"/>
-    <link rel="stylesheet" href="./css/impressum.css"/>
-    <title>DOKUMENT</title>
+    <title>Imprint | Travel Blog</title>
+    <link rel="icon" href="assets/icons/travel-blog-logo.webp" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/impressum.css" />
   </head>
+
   <body>
-    <header></header>
-    <main></main>
-    <footer></footer>
+    <!-- HEADER -->
+    <header id="home">
+      <div class="content">
+        <a href="index.html">
+          <img
+            class="logo"
+            src="assets/icons/travel-blog-logo.webp"
+            alt="Travel Blog - Home"
+          />
+        </a>
+
+        <input
+          class="switch"
+          type="checkbox"
+          id="menu"
+          aria-label="Toggle menu"
+        />
+        <label class="menu-button" for="menu">☰</label>
+
+        <nav class="nav-bar" aria-label="Main navigation">
+          <ul>
+            <li>
+              <a class="nav-highlights" href="index.html#highlights"
+                >Highlights</a
+              >
+            </li>
+            <li><a class="nav-faq" href="index.html#faq">FAQ</a></li>
+            <li>
+              <a class="nav-contact" href="index.html#contact">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- IMPRESSUM -->
+    <main class="content imprint">
+      <div class="imprint-text">
+        <h1>Imprint</h1>
+        <p>
+          We are Eric, Mohamad and Martin. We built Travel Blog together at
+          Developer Akademie with HTML and CSS.
+        </p>
+
+        
+        <h2>Publisher</h2>
+        <address>
+          EriMohaMarti<br />
+          21 jump street<br />
+          Sin-City, Germany
+        </address>
+
+        <h2>Contact</h2>
+        <a href="mailto:hello@world.com">hello@world.com</a>
+        <p class="sample-note">
+          The publisher and contact details are fictional examples for this
+         project.
+        </p>
+      </div>
+
+      <div class="postcard">
+        <img
+          class="postcard-photo"
+          src="assets/img/home/cappadocia-balloons.webp"
+          alt="Hot air balloons above the rooftops of Cappadocia at sunrise"
+        />
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="content">
+        <div class="footer-info">
+          <p>
+            <img src="assets/icons/copyright.svg" alt="©" />Travel Blog 2026
+          </p>
+          <a href="impressum.html" aria-current="page">Imprint</a>
+          <p>Cookie Preferences</p>
+        </div>
+
+        <div class="social-media">
+          <a
+            href="https://www.tiktok.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="assets/icons/tiktok.svg" alt="TikTok" />
+          </a>
+          <a
+            href="https://www.youtube.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="assets/icons/youtube.svg" alt="YouTube" />
+          </a>
+          <a
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="assets/icons/facebook.svg" alt="Facebook" />
+          </a>
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="assets/icons/instagram.svg" alt="Instagram" />
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MOBILE NAVIGATION -->
+    <nav class="mobile-nav" aria-label="Quick navigation">
+      <ul>
+        <li>
+          <a href="index.html#home">
+            <img src="assets/icons/nav-home.svg" alt="Home" />
+          </a>
+        </li>
+        <li>
+          <a href="index.html#highlights">
+            <img src="assets/icons/nav-highlights.svg" alt="Highlights" />
+          </a>
+        </li>
+        <li>
+          <a href="index.html#faq">
+            <img src="assets/icons/nav-faq.svg" alt="FAQ" />
+          </a>
+        </li>
+        <li>
+          <a href="index.html#contact">
+            <img src="assets/icons/nav-contact.svg" alt="Contact" />
+          </a>
+        </li>
+      </ul>
+    </nav>
   </body>
 </html>
