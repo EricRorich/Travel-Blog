@@ -73,3 +73,104 @@
     width: 100%;
   }
 }
+
+
+iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    /* border: none; */
+    border-radius: 24px;
+}
+
+#protipps {
+    display: flex;
+    justify-content: center;
+    margin: 60px 20px;
+
+    .content {
+        position: relative;
+        background-color: #dcece7;
+        border-radius: 20px;
+        padding: 24px 32px;
+
+        h3 {
+            position: absolute;
+            top: -25px;
+            left: -20px;
+            background-color: #4c9e8a;
+            color: #e6d36b;
+            padding: 8px 12px;
+            border-radius: 6px;
+            transform: rotate(-15deg);
+            font-size: 20px;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        img {
+          width: 24px;
+          height: 24px;
+          object-fit: contain;
+        }
+        ol {
+            padding-left: 20px;
+            margin: 0;
+        }
+        a {
+            color: #4c9e8a;
+            font-weight: 700;
+            text-decoration: none;
+        }
+    }
+}
+
+
+#follow-me {
+    justify-content: center;
+    margin: 60px 0;
+
+    .content {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        max-width: 500px;
+        text-align: center;
+        font-family: Arima;
+    }
+    p {
+      font-family: "Arima";
+        font-size: 24px;
+        font-weight: 500;
+        color: var(--color-brown);
+    }
+    p + img {
+        position: absolute;
+        left: 20px;
+        bottom: 8px;
+        width: 90px;
+    }
+    button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        background: #4c9e8a;
+        color: #e6d36b;
+        border: none;
+        border-radius: 30px;
+        padding: 10px 24px;
+        font: inherit;
+        font-size: 24px;
+        cursor: pointer;
+
+        img {
+        position: static;
+        width: 24px;
+        height: 24px;
+        object-fit: contain;
+        }
+    }
+}
