@@ -1,4 +1,4 @@
-/* 14.2857px ist der fest pixwelwert */
+
 
 main {
   /* Damit beide parallel zu eineander stehen */
@@ -14,7 +14,7 @@ main {
     flex-direction: column-reverse;
     align-items: flex-start;
     text-align: left;
-    width: clamp(350px, 192.8571px + 49.1071dvw, 900px);
+    width: clamp(320px, 154.2857px + 51.7857dvw, 900px);
     gap: 40px;
     h2 {
       font-family: Arima;
@@ -47,7 +47,12 @@ main {
     p {
       font-size: 16px;
       padding-right: 30px;
+      /* damit der umbruch sauber verläuft */
+      white-space: nowrap;
     }
+  }
+  #sec1_wrap{
+    display: flex;
   }
   #author {
     display: flex;
@@ -153,5 +158,35 @@ p {
     img:hover ~ img {
       transform: perspective(800px) rotateY(-25deg);
     }
+  }
+}
+@media screen and (max-width:880px) {
+  main #section-wrapper {
+    flex-direction: column;
+    order: 1;
+  }
+  #sec1_wrap {
+    width: 100%;
+  }
+  .switch-text {
+    order: 1;
+  }
+  #text_format {
+    order: 1;
+  }
+
+  #clean_undertext {
+    flex-wrap: wrap;
+    order: 1;
+  }
+  main #author {
+    text-align: center;
+    width: 100%;
+    order: 2;
+    margin: 20px auto 0;
+  }
+  section article {
+    /* Author kontainer wird entfernt und in das Elternelement hinzugefügt. Damit kann ich Sie richtig einordnen*/
+    display: contents;
   }
 }
