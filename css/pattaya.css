@@ -134,8 +134,11 @@
 }
 /* TEILEN */
 .article-share {
+  position: relative;
+  width: min(90dvw, 500px);
+  margin-inline: auto;
   align-items: center;
-  gap: 48px;
+  gap: 40px;
   font-family: "Arima", sans-serif;
   color: var(--color-brown);
   text-align: center;
@@ -144,6 +147,13 @@
 .article-share p {
   max-width: 463px;
   line-height: 1.2;
+}
+
+.share-arrow {
+  position: absolute;
+  left: 20px;
+  bottom: 8px;
+  width: 90px;
 }
 
 .share-button {
@@ -163,17 +173,6 @@
     text-shadow 300ms linear;
 }
 
-.share-button::before {
-  content: "";
-  position: absolute;
-  right: 100%;
-  top: clamp(-30px, 17px - 3.3dvw, -8px);
-  width: clamp(54px, 6.12dvw, 88px);
-  aspect-ratio: 1;
-  background: url("../assets/icons/share-arrow.svg") center / contain no-repeat;
-  pointer-events: none;
-}
-
 .share-button:hover,
 .share-button:focus-visible {
   box-shadow: 0 4px 4px rgba(78, 164, 135, 0.3);
@@ -182,6 +181,10 @@
 
 /* MOBILE ANSICHT */
 @media screen and (max-width: 768px) {
+  .share-arrow {
+  left: 0;
+  width: clamp(48px, 17dvw, 90px);
+}
   .pattaya {
     width: calc(100% - 32px);
     padding: 24px 0 64px;
