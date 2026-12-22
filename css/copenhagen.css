@@ -3,16 +3,17 @@
   display: flex;
   align-items: flex-start;
   gap: var(--gap-medium);
-  padding: clamp(32px, 5.55dvw, 80px) 0;
+  padding: clamp(32px, 5.55dvw, 80px) 0 clamp(32px, 3.9dvw, 56px);
 }
 
 .article-text {
   flex: 1;
+  min-width: 0;
 }
 
 .article-subtitle {
   color: var(--color-green);
-  font-size: clamp(22px, 2.5dvw, 36px);
+  font-size: clamp(22px, 2.78dvw, 40px);
   font-weight: 700;
 }
 
@@ -22,8 +23,8 @@
 }
 
 .article-summary {
-  margin-top: 20px;
-  font-size: clamp(20px, 1.8dvw, 26px);
+  margin-top: 16px;
+  font-size: clamp(20px, 1.95dvw, 28px);
   line-height: 1.2;
 }
 
@@ -31,7 +32,8 @@
 .article-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px var(--gap-medium);
+  gap: 8px 16px;
+  font-size: 16px;
   margin-top: var(--gap-medium);
 }
 
@@ -43,7 +45,10 @@
 
 /* AUTORENPROFIL */
 .author-card {
-  width: 280px;
+  width: 272px;
+  flex-shrink: 0;
+  font-size: 16px;
+  line-height: 1.2;
   align-items: center;
   padding: 16px;
   border-radius: 30px;
@@ -52,6 +57,8 @@
 
 .author-card img {
   width: 120px;
+  height: 120px;
+  object-fit: cover;
   border-radius: 50%;
   margin-bottom: 12px;
 }
@@ -78,31 +85,34 @@
 iframe {
     width: 100%;
     aspect-ratio: 16 / 9;
-    /* border: none; */
-    border-radius: 24px;
+    border: none;
+    border-radius: clamp(20px, 3.5dvw, 50px);
+    display: block;
 }
 
 #protipps {
     display: flex;
     justify-content: center;
-    margin: 60px 20px;
+    margin: clamp(72px, 10.4dvw, 150px) 0 0;
 
     .content {
         position: relative;
         background-color: #dcece7;
         border-radius: 20px;
-        padding: 24px 32px;
+        padding: 24px 32px 24px 48px;
+        width: 80%;
+        max-width: 1100px;
 
         h3 {
             position: absolute;
             top: -25px;
             left: -20px;
             background-color: #4c9e8a;
-            color: #e6d36b;
+            color: var(--color-yellow);
             padding: 8px 12px;
             border-radius: 6px;
             transform: rotate(-15deg);
-            font-size: 20px;
+            font-size: 24px;
             margin: 0;
             display: flex;
             align-items: center;
@@ -128,7 +138,7 @@ iframe {
 
 #follow-me {
     justify-content: center;
-    margin: 60px 0;
+    margin: clamp(48px, 5.55dvw, 80px) 0;
 
     .content {
         position: relative;
@@ -157,11 +167,13 @@ iframe {
         align-items: center;
         justify-content: center;
         gap: 12px;
-        background: #4c9e8a;
-        color: #e6d36b;
+        background: var(--color-green);
+        color: var(--color-yellow);
         border: none;
         border-radius: 30px;
         padding: 10px 24px;
+        width: 158px;
+        height: 48px;
         font: inherit;
         font-size: 24px;
         cursor: pointer;
@@ -173,4 +185,72 @@ iframe {
         object-fit: contain;
         }
     }
+}
+
+
+/* Textabschnitte wie bei Artikel 1 */
+main {
+  font-size: clamp(16px, 1.67dvw, 24px);
+}
+
+main > section:not(.article-intro, #video, #protipps, #follow-me) {
+  color: var(--color-3dbrown);
+}
+
+.article-meta img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.author-card > p:not(.author-bio) {
+  font-family: Arima, sans-serif;
+  text-align: center;
+}
+
+.author-bio {
+  align-self: stretch;
+}
+
+#video {
+  margin: clamp(40px, 5.55dvw, 80px) 0 clamp(48px, 6.25dvw, 90px);
+
+  .content {
+    width: 78%;
+    max-width: 940px;
+  }
+}
+
+.text-list {
+  margin: 24px 0;
+
+  p {
+    margin-bottom: 24px;
+  }
+
+  ul {
+    padding-left: 36px;
+  }
+}
+
+/* Mobile Ansicht */
+@media screen and (max-width: 768px) {
+  #video .content {
+    width: 90%;
+  }
+
+  #protipps .content {
+    width: 90%;
+    padding: 36px 20px 20px;
+
+    h3 {
+      font-size: 20px;
+      left: 0;
+    }
+  }
+
+  #follow-me p + img {
+    width: clamp(48px, 17dvw, 90px);
+    left: 0;
+  }
 }
