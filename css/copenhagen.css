@@ -65,6 +65,7 @@
 
 .author-bio {
   margin-top: 12px;
+  align-self: stretch;
 }
 
 @media screen and (max-width: 768px) {
@@ -193,7 +194,7 @@ main {
   font-size: clamp(16px, 1.67dvw, 24px);
 }
 
-main > section:not(.article-intro, #video, #protipps, #follow-me) {
+.article-content {
   color: var(--color-3dbrown);
 }
 
@@ -203,13 +204,9 @@ main > section:not(.article-intro, #video, #protipps, #follow-me) {
   object-fit: contain;
 }
 
-.author-card > p:not(.author-bio) {
+.author-label {
   font-family: Arima, sans-serif;
   text-align: center;
-}
-
-.author-bio {
-  align-self: stretch;
 }
 
 #video {
