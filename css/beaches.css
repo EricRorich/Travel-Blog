@@ -1,13 +1,19 @@
-
-
 main {
   /* Damit beide parallel zu eineander stehen */
   section {
     display: flex;
     flex-direction: row;
     align-items: flex-start;
-    margin-top: clamp(32px, 5.55dvw, 80px);
   }
+  #section-wrapper{
+    max-width: 1200px;
+    width: 90%;
+    margin-inline: auto;
+  }
+  /* #article_wrapper {
+    margin: clamp(32px, 5.55dvw, 80px);
+    margin-top: 15px;
+  } */
   .switch-text {
     display: flex;
     justify-content: space-between;
@@ -15,16 +21,16 @@ main {
     align-items: flex-start;
     text-align: left;
     width: clamp(320px, 154.2857px + 51.7857dvw, 900px);
-    gap: 40px;
+    gap: 8px;
     h2 {
       font-family: Arima;
       font-size: clamp(36px, 4.45dvw, 64px);
       font-weight: bold;
       color: rgba(241, 201, 83, 1);
-      padding-bottom: 10px;
+      /* padding-bottom: 10px; */
     }
     h3 {
-      font-size: clamp(20px, 2.78dvw, 40px);
+      font-size: clamp(18px, 2.78dvw, 40px);
       font-family: Palanquin;
       font-weight: 600;
       color: rgba(78, 164, 135, 1);
@@ -51,8 +57,9 @@ main {
       white-space: nowrap;
     }
   }
-  #sec1_wrap{
+  #sec1_wrap {
     display: flex;
+    gap: 15px;
   }
   #author {
     display: flex;
@@ -63,6 +70,7 @@ main {
     background: rgba(78, 164, 135, 0.2);
     border-radius: 30px;
     padding: 16px;
+    margin: 16px;
     gap: 8px;
     img {
       width: 120px;
@@ -161,30 +169,42 @@ main p {
     }
   }
 }
-@media screen and (max-width:880px) {
+@media screen and (max-width: 1000px) {
   main #section-wrapper {
     flex-direction: column;
     order: 1;
   }
+  .switch-text,
+  #text_format,
+  #clean_undertext {
+    margin-left: clamp(16px, 5.55dvw, 80px);
+    margin-right: clamp(16px, 5.55dvw, 80px);
+  }
+  main #clean_undertext {
+    flex-wrap: wrap;
+    order: 1;
+    p {
+      font-size: 14px;
+    }
+  }
+
   #sec1_wrap {
     width: 100%;
   }
-  .switch-text {
+  main .switch-text {
     order: 1;
+    width: 100%;
+    gap: 8px;
+    margin-top: 15px;
   }
   #text_format {
     order: 1;
   }
 
-  #clean_undertext {
-    flex-wrap: wrap;
-    order: 1;
-  }
   main #author {
     text-align: center;
     width: 100%;
     order: 2;
-    margin: 20px auto 0;
   }
   section article {
     /* Author kontainer wird entfernt und in das Elternelement hinzugefügt. Damit kann ich Sie richtig einordnen*/
@@ -195,32 +215,32 @@ main p {
 #protipps {
   display: flex;
   justify-content: center;
-  margin: clamp(40px, 5.55dvw, 80px) 0 0;
-
+  margin: clamp(70px, 5.55dvw, 80px) 0 30px;
+  width: 100%;
   .content {
     position: relative;
-    background-color: #dcece7;
-    border-radius: 20px;
+    background-color: #4ea48733;
+    border-radius: 30px;
     padding: 24px 32px 24px 48px;
 
     h3 {
       position: absolute;
-      top: -25px;
-      left: -20px;
+      top: -40px;
+      left: -30px;
       background-color: #4c9e8a;
       color: var(--color-yellow);
       padding: 8px 12px;
-      border-radius: 6px;
+      border-radius: 10px;
       transform: rotate(-15deg);
-      font-size: 20px;
+      font-size: 28px;
       margin: 0;
       display: flex;
       align-items: center;
       gap: 8px;
     }
     img {
-      width: 24px;
-      height: 24px;
+      width: 43px;
+      height: 42px;
       object-fit: contain;
     }
     ol {
@@ -252,7 +272,7 @@ main p {
   }
   p {
     font-family: "Arima";
-    font-size: 24px;
+    font-size: clamp(15px, 12.4286px + 0.8036vw, 24px);
     font-weight: 500;
     color: var(--color-brown);
   }
@@ -348,11 +368,6 @@ main {
   }
 }
 
-#protipps .content {
-  width: 83%;
-  max-width: 1080px;
-}
-
 #follow-me button {
   width: 158px;
   height: 48px;
@@ -364,14 +379,7 @@ main {
     > section:first-child {
       flex-direction: column;
 
-      article.content,
-      #author {
-        width: 100%;
-      }
-    }
-
-    #clean_undertext p {
-      flex: 1 1 45%;
+      
     }
 
     .switch-text h2 {
