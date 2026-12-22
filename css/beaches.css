@@ -6,7 +6,7 @@ main {
     display: flex;
     flex-direction: row;
     align-items: flex-start;
-    margin-top: 50px;
+    margin-top: clamp(32px, 5.55dvw, 80px);
   }
   .switch-text {
     display: flex;
@@ -18,15 +18,15 @@ main {
     gap: 40px;
     h2 {
       font-family: Arima;
-      font-size: clamp(40px, 33.1429px + 2.1429dvw, 64px);
+      font-size: clamp(36px, 4.45dvw, 64px);
       font-weight: bold;
       color: rgba(241, 201, 83, 1);
       padding-bottom: 10px;
     }
     h3 {
-      font-size: clamp(20px, 14.2857px + 1.7857dvw, 40px);
+      font-size: clamp(20px, 2.78dvw, 40px);
       font-family: Palanquin;
-      font-weight: SemiBold;
+      font-weight: 600;
       color: rgba(78, 164, 135, 1);
     }
   }
@@ -58,12 +58,12 @@ main {
     display: flex;
     align-items: center;
     flex-direction: column;
-    width: 290px;
+    width: 272px;
     height: auto;
     background: rgba(78, 164, 135, 0.2);
     border-radius: 30px;
     padding: 16px;
-    gap: 16px;
+    gap: 8px;
     img {
       width: 120px;
       height: 120px;
@@ -73,7 +73,7 @@ main {
       font-family: Arima;
       font-weight: bold;
       font-size: clamp(16px, 15.4286px + 0.1786dvw, 18px);
-      color: var(--brown);
+      color: var(--color-brown);
     }
     p {
       text-align: center;
@@ -86,19 +86,20 @@ main {
     font-weight: 400;
   }
 }
-.content {
-  width: 100%;
-  max-width: 1440px;
-  padding: 0px 20px;
+main .content {
+  width: 90%;
+  max-width: 1200px;
+  padding: 0;
 }
 
-p {
+main p {
   color: var(--color-3dbrown);
 }
 
 .text-list {
-  margin-top: 48px;
-  padding: 0 60px;
+  margin: clamp(32px, 5.55dvw, 80px) auto 0;
+  width: 83%;
+  padding: 0;
   color: var(--color-3dbrown);
 
   p {
@@ -122,7 +123,7 @@ p {
 #beach-slider {
   display: flex;
   justify-content: center;
-  margin: 80px 0;
+  margin: clamp(40px, 5.55dvw, 80px) 0;
 
   .content {
     display: flex;
@@ -135,17 +136,17 @@ p {
       text-align: center;
       font-family: Arima;
       font-size: 32px;
-      color: var(--brown);
+      color: var(--color-brown);
       margin-bottom: 48px;
     }
 
     img {
-      width: 20%;
-      max-width: 250px;
-      height: 400px;
+      width: 24%;
+      max-width: 300px;
+      height: clamp(150px, 30dvw, 435px);
       object-fit: cover;
       border-radius: 16px;
-      margin-left: -25px;
+      margin-left: clamp(-60px, -4.17dvw, -16px);
       box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
       transform: perspective(800px) rotateY(25deg);
       transition: transform 0.3s;
@@ -188,5 +189,232 @@ p {
   section article {
     /* Author kontainer wird entfernt und in das Elternelement hinzugefügt. Damit kann ich Sie richtig einordnen*/
     display: contents;
+  }
+}
+
+#protipps {
+  display: flex;
+  justify-content: center;
+  margin: clamp(40px, 5.55dvw, 80px) 0 0;
+
+  .content {
+    position: relative;
+    background-color: #dcece7;
+    border-radius: 20px;
+    padding: 24px 32px 24px 48px;
+
+    h3 {
+      position: absolute;
+      top: -25px;
+      left: -20px;
+      background-color: #4c9e8a;
+      color: var(--color-yellow);
+      padding: 8px 12px;
+      border-radius: 6px;
+      transform: rotate(-15deg);
+      font-size: 20px;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    img {
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
+    }
+    ol {
+      padding-left: 20px;
+      margin: 0;
+    }
+    a {
+      color: #4c9e8a;
+      font-weight: 700;
+      text-decoration: none;
+    }
+  }
+}
+
+#follow-me {
+  justify-content: center;
+  margin: clamp(40px, 5.55dvw, 80px) 0;
+
+  .content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    font-family: Arima;
+  }
+  p {
+    font-family: "Arima";
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--color-brown);
+  }
+  p + img {
+    position: absolute;
+    left: 12px;
+    bottom: 8px;
+    width: 90px;
+  }
+  button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: var(--color-green);
+    color: var(--color-yellow);
+    border: none;
+    border-radius: 30px;
+    padding: 10px 24px;
+    font: inherit;
+    font-size: 24px;
+    cursor: pointer;
+
+    img {
+      position: static;
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
+    }
+  }
+}
+
+/* Artikel-Einstieg und Anpassungen an die Vorlage */
+main {
+  font-size: clamp(16px, 1.67dvw, 24px);
+
+  > section:first-child {
+    gap: var(--gap-medium);
+
+    article.content {
+      flex: 1;
+      min-width: 0;
+      width: auto;
+      margin: 0;
+    }
+
+    #author {
+      flex-shrink: 0;
+      line-height: 1.15;
+      font-size: 16px;
+
+      h3 {
+        text-align: center;
+        font-size: 16px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+    }
+
+    #a-text {
+      font-family: Palanquin;
+      text-align: left;
+    }
+  }
+
+  #clean_undertext {
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin-top: 32px;
+
+    p {
+      display: flex;
+      align-items: center;
+      padding-right: 0;
+
+      img {
+        width: 22px;
+      }
+    }
+  }
+}
+
+#beach-slider {
+  .content {
+    width: 83%;
+    max-width: 1100px;
+
+    img:first-of-type {
+      margin-left: 0;
+    }
+  }
+}
+
+#protipps .content {
+  width: 83%;
+  max-width: 1080px;
+}
+
+#follow-me button {
+  width: 158px;
+  height: 48px;
+}
+
+/* Mobile Ansicht */
+@media screen and (max-width: 768px) {
+  main {
+    > section:first-child {
+      flex-direction: column;
+
+      article.content,
+      #author {
+        width: 100%;
+      }
+    }
+
+    #clean_undertext p {
+      flex: 1 1 45%;
+    }
+
+    .switch-text h2 {
+      font-size: clamp(32px, 7dvw, 48px);
+    }
+  }
+
+  .text-list {
+    width: 100%;
+    padding-left: 12px;
+  }
+
+  #beach-slider .content {
+    width: 90%;
+
+    h3 {
+      font-size: 24px;
+      margin-bottom: 24px;
+    }
+
+    img {
+      width: 23%;
+      height: clamp(120px, 36dvw, 260px);
+      margin-left: -5%;
+    }
+  }
+
+  #protipps .content {
+    width: 90%;
+    padding: 36px 20px 20px;
+
+    h3 {
+      left: 0;
+    }
+  }
+
+  #follow-me .content {
+    width: 90%;
+    gap: 32px;
+  }
+
+  #follow-me p + img {
+    width: clamp(48px, 17dvw, 90px);
+    left: 0;
   }
 }
