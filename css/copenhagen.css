@@ -81,112 +81,109 @@
   }
 }
 
-
 iframe {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    border: none;
-    border-radius: clamp(20px, 3.5dvw, 50px);
-    display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: clamp(20px, 3.5dvw, 50px);
+  display: block;
 }
 
 #protipps {
-    display: flex;
-    justify-content: center;
-    margin: clamp(72px, 10.4dvw, 150px) 0 0;
+  display: flex;
+  justify-content: center;
+  margin: clamp(72px, 10.4dvw, 150px) 0 0;
 
-    .content {
-        position: relative;
-        background-color: #dcece7;
-        border-radius: 20px;
-        padding: 24px 32px 24px 48px;
-        width: 80%;
-        max-width: 1100px;
+  .content {
+    position: relative;
+    background-color: #dcece7;
+    border-radius: 20px;
+    padding: 24px 32px 24px 48px;
+    width: 80%;
+    max-width: 1100px;
 
-        h3 {
-            position: absolute;
-            top: -25px;
-            left: -20px;
-            background-color: #4c9e8a;
-            color: var(--color-yellow);
-            padding: 8px 12px;
-            border-radius: 6px;
-            transform: rotate(-15deg);
-            font-size: 24px;
-            margin: 0;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-        img {
-          width: 24px;
-          height: 24px;
-          object-fit: contain;
-        }
-        ol {
-            padding-left: 20px;
-            margin: 0;
-        }
-        a {
-            color: #4c9e8a;
-            font-weight: 700;
-            text-decoration: none;
-        }
+    h3 {
+      position: absolute;
+      top: -25px;
+      left: -20px;
+      background-color: #4c9e8a;
+      color: var(--color-yellow);
+      padding: 8px 12px;
+      border-radius: 6px;
+      transform: rotate(-15deg);
+      font-size: 24px;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
+    img {
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
+    }
+    ol {
+      padding-left: 20px;
+      margin: 0;
+    }
+    a {
+      color: #4c9e8a;
+      font-weight: 700;
+      text-decoration: none;
+    }
+  }
 }
-
 
 #follow-me {
+  justify-content: center;
+  margin: clamp(48px, 5.55dvw, 80px) 0;
+
+  .content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    max-width: 500px;
+    text-align: center;
+    font-family: Arima;
+  }
+  p {
+    font-family: "Arima";
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--color-brown);
+  }
+  p + img {
+    position: absolute;
+    left: 20px;
+    bottom: 8px;
+    width: 90px;
+  }
+  button {
+    display: flex;
+    align-items: center;
     justify-content: center;
-    margin: clamp(48px, 5.55dvw, 80px) 0;
+    gap: 12px;
+    background: var(--color-green);
+    color: var(--color-yellow);
+    border: none;
+    border-radius: 30px;
+    padding: 10px 24px;
+    width: 158px;
+    height: 48px;
+    font: inherit;
+    font-size: 24px;
+    cursor: pointer;
 
-    .content {
-        position: relative;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 40px;
-        max-width: 500px;
-        text-align: center;
-        font-family: Arima;
+    img {
+      position: static;
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
     }
-    p {
-      font-family: "Arima";
-        font-size: 24px;
-        font-weight: 500;
-        color: var(--color-brown);
-    }
-    p + img {
-        position: absolute;
-        left: 20px;
-        bottom: 8px;
-        width: 90px;
-    }
-    button {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 12px;
-        background: var(--color-green);
-        color: var(--color-yellow);
-        border: none;
-        border-radius: 30px;
-        padding: 10px 24px;
-        width: 158px;
-        height: 48px;
-        font: inherit;
-        font-size: 24px;
-        cursor: pointer;
-
-        img {
-        position: static;
-        width: 24px;
-        height: 24px;
-        object-fit: contain;
-        }
-    }
+  }
 }
-
 
 /* Textabschnitte wie bei Artikel 1 */
 main {
