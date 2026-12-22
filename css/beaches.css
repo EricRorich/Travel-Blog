@@ -133,6 +133,17 @@ main p {
   justify-content: center;
   margin: clamp(40px, 5.55dvw, 80px) 0;
 
+  .slider-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+  .switch,
+  .slider-points {
+    display: none;
+  }
+
   .content {
     display: flex;
     flex-wrap: wrap;
@@ -169,7 +180,7 @@ main p {
     }
   }
 }
-@media screen and (max-width: 1000px) {
+@media screen and (max-width:  1000px) {
   main #section-wrapper {
     flex-direction: column;
     order: 1;
@@ -392,7 +403,7 @@ main {
     padding-left: 12px;
   }
 
-  #beach-slider .content {
+  /* #beach-slider .content {
     width: 90%;
 
     h3 {
@@ -405,7 +416,7 @@ main {
       height: clamp(120px, 36dvw, 260px);
       margin-left: -5%;
     }
-  }
+  } */
 
   #protipps .content {
     width: 90%;
@@ -425,4 +436,110 @@ main {
     width: clamp(48px, 17dvw, 90px);
     left: 0;
   }
+
+  #beach-slider {
+  .content {
+    width: 100%;
+    overflow: hidden;    /*hier wird der rest des bildes abgeschnitten */
+
+    h3 {
+      font-size: 24px;
+      margin-bottom: 48px;
+    }
+/* image und hover anpassen*/
+    img,
+    img:hover,
+    img:hover ~ img {
+      flex: 0 0 230px;
+      width: 230px;
+      height: 335px;
+      margin-left: -25px;
+      transform: perspective(800px) rotateY(25deg) scale(0.8);
+      transition: transform 0.3s ease-in-out;
+    }
+  }
+/* hier wird der/die punkte wieder in ein block gesetzt */
+  .switch {
+    display: block;
+  }
+
+  .slider-images {
+    position: relative;
+    left: calc(50% - 115px);
+    justify-content: flex-start;
+    transition: transform 0.4s ease-in-out;
+  }
+
+  .slider-points {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 48px;
+
+/* die "Label" der punkte */
+    label {
+      width: 24px;
+      height: 24px;
+      border-radius: 30px;
+      background-color: #cce4dc;
+      transition: 0.3s;
+    }
+  }
+
+  /* Bilder verschieben/sliden */
+  #beach-1:checked ~ .slider-images {
+    transform: translateX(0);
+  }
+  #beach-2:checked ~ .slider-images {
+    transform: translateX(-200px);
+  }
+  #beach-3:checked ~ .slider-images {
+    transform: translateX(-400px);
+  }
+  #beach-4:checked ~ .slider-images {
+    transform: translateX(-600px);
+  }
+  #beach-5:checked ~ .slider-images {
+    transform: translateX(-825px);
+  }
+
+  /* ausgewähltes bild gerade stellen */
+  #beach-1:checked ~ .slider-images img:nth-child(1),
+  #beach-2:checked ~ .slider-images img:nth-child(2),
+  #beach-3:checked ~ .slider-images img:nth-child(3),
+  #beach-4:checked ~ .slider-images img:nth-child(4),
+  #beach-5:checked ~ .slider-images img:nth-child(5) {
+    transform: perspective(800px) rotateY(0deg) scale(1);
+  }
+
+  /* bilder rechts in die gegenrichtung drehen */
+  #beach-1:checked ~ .slider-images img:nth-child(1) ~ img,
+  #beach-2:checked ~ .slider-images img:nth-child(2) ~ img,
+  #beach-3:checked ~ .slider-images img:nth-child(3) ~ img,
+  #beach-4:checked ~ .slider-images img:nth-child(4) ~ img {
+    transform: perspective(800px) rotateY(-25deg) scale(0.8);
+  }
+
+  /* aktiven slider punkt hervorheben */
+  #beach-1:checked ~ .slider-points label[for="beach-1"],
+  #beach-2:checked ~ .slider-points label[for="beach-2"],
+  #beach-3:checked ~ .slider-points label[for="beach-3"],
+  #beach-4:checked ~ .slider-points label[for="beach-4"],
+  #beach-5:checked ~ .slider-points label[for="beach-5"] {
+    width: 44px;
+    background-color: var(--color-green);
+  }
+
+  /* hover animation */
+:is(#beach-1, #beach-2, #beach-3, #beach-4, #beach-5):checked ~ .slider-images:has(img:hover) img {
+  transform: perspective(800px) rotateY(25deg) scale(0.8);
+}
+:is(#beach-1, #beach-2, #beach-3, #beach-4, #beach-5):checked ~ .slider-images:has(img:hover) img:hover {
+  transform: perspective(800px) rotateY(0deg) scale(1.1);
+  z-index: 1;
+}
+:is(#beach-1, #beach-2, #beach-3, #beach-4, #beach-5):checked ~ .slider-images:has(img:hover) img:hover ~ img {
+  transform: perspective(800px) rotateY(-25deg) scale(0.8);
+}
+}
 }
