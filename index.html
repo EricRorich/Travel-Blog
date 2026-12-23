@@ -76,7 +76,7 @@
           offers a distinct way to explore the world.
         </p>
 
-        <!-- Die drei Radiobuttons gehören durch den gleichen Namen zusammen. -->
+        <!-- Die Radiobuttons gehören durch den gleichen Namen zusammen. -->
         <div class="slider">
           <input
             class="switch"
@@ -100,7 +100,13 @@
             id="pattaya"
             aria-label="Pattaya"
           />
-
+          <input
+            class="switch"
+            type="radio"
+            name="travel"
+            id="fuji"
+            aria-label="Mount Fuji"
+          />
           <div class="slider-images">
             <img
               class="beach-photo"
@@ -109,6 +115,11 @@
             />
             <img src="assets/img/article2/copenhagen-nyhavn.webp" alt="" />
             <img src="assets/img/article3/pattaya-coast.webp" alt="" />
+            <img
+              class="fuji-photo"
+              src="assets/img/home/mount-fuji.webp"
+              alt="Mount Fuji and the Chureito Pagoda"
+            />
           </div>
 
           <!-- Nur der Beitrag zum ausgewählten Bild ist sichtbar und anklickbar. -->
@@ -155,11 +166,29 @@
               </p>
             </div>
           </a>
+          <div class="slide fuji-slide">
+            <div class="slide-text">
+              <h3>Mount Fuji</h3>
+
+              <p class="desktop-description">
+                The most iconic mountain and an active volcano located about 100
+                kilometers southwest of Tokyo. Written with the characters for
+                “wealth” and “samurai,” Fuji’s name evokes a sense of strength,
+                honor, and enduring prestige.
+              </p>
+
+              <p class="mobile-description">
+                The most iconic mountain and an active volcano located about 100
+                kilometers southwest of ...
+              </p>
+            </div>
+          </div>
 
           <div class="slider-points">
             <label for="beaches" class="beach-point"></label>
             <label for="copenhagen" class="copenhagen-point"></label>
             <label for="pattaya" class="pattaya-point"></label>
+            <label for="fuji" class="fuji-point"></label>
           </div>
         </div>
       </section>
