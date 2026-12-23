@@ -235,13 +235,22 @@ main .content {
   background-color: rgba(15, 47, 43, 0.5);
 }
 
-.slider-points label {
+.slider-points label,
+.slider-points::after {
   width: 44px;
   height: 44px;
   background-image: url("../assets/icons/slider-inactive.svg");
   background-repeat: no-repeat;
   background-position: center;
+}
+
+.slider-points label {
   cursor: pointer;
+}
+
+/* Vierter Slider-Punkt ohne Funktion */
+.slider-points::after {
+  content: "";
 }
 
 #beaches:checked ~ .slider-points .beach-point,
@@ -295,9 +304,10 @@ main .content {
     bottom: 80px;
   }
 
-  .slider-points label {
-    background-image: url("../assets/icons/slider-mobile-inactive.svg");
-  }
+  .slider-points label,
+.slider-points::after {
+  background-image: url("../assets/icons/slider-mobile-inactive.svg");
+}
 
   #beaches:checked ~ .slider-points .beach-point,
   #copenhagen:checked ~ .slider-points .copenhagen-point,
