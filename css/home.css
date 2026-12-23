@@ -176,6 +176,10 @@ main .content {
   transform: translateX(-200%);
 }
 
+#fuji:checked ~ .slider-images {
+  transform: translateX(-300%);
+}
+
 .slide {
   display: none;
   position: absolute;
@@ -189,7 +193,8 @@ main .content {
 
 #beaches:checked ~ .beach-link,
 #copenhagen:checked ~ .copenhagen-link,
-#pattaya:checked ~ .pattaya-link {
+#pattaya:checked ~ .pattaya-link,
+#fuji:checked ~ .fuji-slide {
   display: block;
 }
 
@@ -223,6 +228,11 @@ main .content {
   color: var(--color-yellow);
 }
 
+
+.slider .switch {
+  bottom: 36px;
+  pointer-events: none;
+}
 .slider-points {
   position: absolute;
   bottom: 36px;
@@ -235,27 +245,19 @@ main .content {
   background-color: rgba(15, 47, 43, 0.5);
 }
 
-.slider-points label,
-.slider-points::after {
+.slider-points label {
   width: 44px;
   height: 44px;
   background-image: url("../assets/icons/slider-inactive.svg");
   background-repeat: no-repeat;
   background-position: center;
-}
-
-.slider-points label {
   cursor: pointer;
-}
-
-/* Vierter Slider-Punkt ohne Funktion */
-.slider-points::after {
-  content: "";
 }
 
 #beaches:checked ~ .slider-points .beach-point,
 #copenhagen:checked ~ .slider-points .copenhagen-point,
-#pattaya:checked ~ .slider-points .pattaya-point {
+#pattaya:checked ~ .slider-points .pattaya-point,
+#fuji:checked ~ .slider-points .fuji-point {
   background-image: url("../assets/icons/slider-active_yellow.svg");
 }
 
@@ -300,19 +302,24 @@ main .content {
     display: block;
   }
 
-  .slider-points {
-    bottom: 80px;
-  }
-
-  .slider-points label,
-.slider-points::after {
-  background-image: url("../assets/icons/slider-mobile-inactive.svg");
+  .slider .switch,
+.slider-points {
+  bottom: 80px;
 }
+
+    .slider-points label {
+    background-image: url("../assets/icons/slider-mobile-inactive.svg");
+  }
 
   #beaches:checked ~ .slider-points .beach-point,
   #copenhagen:checked ~ .slider-points .copenhagen-point,
-  #pattaya:checked ~ .slider-points .pattaya-point {
+  #pattaya:checked ~ .slider-points .pattaya-point,
+  #fuji:checked ~ .slider-points .fuji-point {
     background-image: url("../assets/icons/slider-mobile-active.svg");
+  }
+
+  .fuji-photo {
+    object-position: 65% center;
   }
 }
 
